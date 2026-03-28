@@ -235,7 +235,7 @@ The revenue vs profit scatter on Page 3 identifies a subset of customers generat
 
 **1. Clone the Repository:**
 ```bash
-git clone
+git clone https://github.com/shailendragadakari/Superstore-Sales-Dashboard.git
 cd sales-performance-dashboard
 ```
 
